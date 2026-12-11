@@ -1,0 +1,55 @@
+eventId: 63432786-3c91-4ec4-a354-2f9b867e47ce
+title: London Sitecore Usergroup - January 2027
+excerpt: New year, new knowledge! Come over to EPAM's office on January 14th for our first meeting of the year.
+intro: >
+  Our first Sitecore meet-up for 2027 will be at EPAM's London office on the 14th January. Come along and ring in the New Year
+  with some new Sitecore knowledge. We've got speakers lined up on Incremental Static Regeneration with Sitecore headless,
+  on driving migrations with AI, a quick plug for the latest Scrunch features and one more session to be announced soon.
+  <br/> &nbsp; <br/> 
+  So make a resolution, stick the date in your diary and start the year as you mean to go on...
+meta:
+  description: New year, new knowledge! Come over to EPAM's office on January 14th for the first Sitecore User Group meeting of the year, with ISR, Scrunch, AI and more.
+date: !!timestamp 2027-01-14 17:30:00+00:00
+duration: 150
+dateConfirmed: true
+showOnlineRsvp: true
+showEventImage: true
+talksTbc: false
+sponsors:
+  - epam
+venue: 
+  name: EPAM
+  address: Floor 5, 9 Devonshire Square, London EC2M 4YF
+location: London
+agenda:
+  - type: item
+    time: '17:30'
+    description: Arrival and networking
+  - type: talk 
+    time: '18:00'
+    speakers:
+      - kingsleyhibbert
+      - seancarter
+    title: "Stale Pages No More: On-Demand ISR for Headless Sitecore"
+    description: In this joint session, Sean Carter from Sitecore will first unpack the challenges and pitfalls of publishing consistency across Sitecore headless implementations (XP/SitecoreAI), drawing on some real world implementations as well the reasons behind why things go wrong. Kingsley will then give a demo which tackles this challenge so content goes live almost instantly when it’s published, at enterprise scale.
+  - type: item
+    time: '18:30'
+    description: Break
+  - type: item
+    time: '18:35'
+    description: A brief "Latest news from Scrunch!" pitch from Sitecore's Sumith Damodaran, to keep you in the loop with the latest updates.
+  - type: talk
+    time: '18:40'
+    speaker: jasonbert
+    title: I Didn't Write a Line of Code! Agentic Migration from Source Site to SitecoreAI
+    description: 	What if you could point an AI agent at a live website and get back a Figma design system, working Next.js components and a fully authorable SitecoreAI site, in every language the source supports? This session shows a migration process built entirely through agentic development with GitHub Copilot and Claude Code. It takes a site from crawl and information architecture, through measured component specs and Figma golden pages, to Content SDK components and migrated content in SitecoreAI.
+  - type: item
+    time: '19:10'
+    description: Break
+  - type: talk
+    time: '19:20'
+    speaker: timothymarsh
+    title: Title to be announced
+  - type: item
+    time: '20:00'
+    description: Close
